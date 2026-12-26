@@ -145,8 +145,9 @@ local Redis for the messaging tests; GitHub Actions provides both.
 
 Every push runs the backend test suite, the frontend lint and a production build
 in GitHub Actions - see the badge at the top of this file. The workflow lives in
-[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) and the deployment
-jobs run automatically after a green build.
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). Deployments are handled by
+Railway and Vercel straight from the Git integration (see `railway.json` and
+`vercel.json`), so a green build is the gate for a release.
 
 ## 📁 Project Structure
 
