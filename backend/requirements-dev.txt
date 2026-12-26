@@ -1,0 +1,5 @@
+# Extra dependencies for the backend test suite.
+-r requirements.txt
+pytest==8.3.4
+# starlette 0.27 (FastAPI 0.104) is incompatible with httpx >= 0.28
+httpx<0.28
