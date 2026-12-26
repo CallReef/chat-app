@@ -301,6 +301,14 @@ docker-compose up -d postgres redis
 4. Add tests if applicable
 5. Submit a pull request
 
+## 📸 Live demo
+
+Screenshots captured from a local run of this project:
+
+[![chat-app demo](https://callreef-demos.space.mcode.io/assets/chat-app.png)](https://callreef-demos.space.mcode.io)
+
+**[View the full demo gallery →](https://callreef-demos.space.mcode.io)** — the other projects in this portfolio are captured there too.
+
 ## 📄 License
 
 This project is licensed under the MIT License.
@@ -317,3 +325,4 @@ This chat application demonstrates several advanced concepts that are highly val
 - **User Experience**: Responsive design and real-time features
 
 Perfect for showcasing your full-stack development skills! 🚀
+
