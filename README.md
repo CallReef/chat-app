@@ -1,5 +1,7 @@
 # Chat App - Real-time Messaging
 
+[![CI](https://github.com/CallReef/chat-app/actions/workflows/deploy.yml/badge.svg)](https://github.com/CallReef/chat-app/actions/workflows/deploy.yml)
+
 A full-stack real-time chat application built with FastAPI, Next.js, and Redis. This project demonstrates modern web development practices with real-time communication, authentication, and scalable architecture.
 
 ## ✨ Features
@@ -88,7 +90,7 @@ The app will be available at:
 cd backend
 
 # Install dependencies
-bun install
+pip install -r requirements.txt
 
 # Set up environment
 cp .env.example .env
@@ -125,6 +127,26 @@ The app comes with pre-loaded demo accounts for easy testing:
 - **alice** / password123
 - **bob** / password123  
 - **charlie** / password123
+
+## 🧪 Testing
+
+```bash
+# Backend tests (pytest)
+cd backend && python -m pytest tests/ -v
+
+# Frontend lint
+cd frontend && bun run lint
+```
+
+The backend suite runs against an isolated SQLite database and only needs a
+local Redis for the messaging tests; GitHub Actions provides both.
+
+## 🔄 Continuous Integration
+
+Every push runs the backend test suite, the frontend lint and a production build
+in GitHub Actions - see the badge at the top of this file. The workflow lives in
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) and the deployment
+jobs run automatically after a green build.
 
 ## 📁 Project Structure
 
